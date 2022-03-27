@@ -1,8 +1,8 @@
 ## TODOs
 
 - PEM + DER
-  - [ ] private keys
-  - [ ] public keys
+  - [x] private keys
+  - [x] public keys
   - [ ] certificates
 - OpenSSH
   - [x] private keys
