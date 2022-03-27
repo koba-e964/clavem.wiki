@@ -4,6 +4,7 @@
   - [x] private keys
   - [x] public keys
   - [ ] certificates
+  - [ ] CSRs
 - OpenSSH
   - [x] private keys
   - [ ] public keys
