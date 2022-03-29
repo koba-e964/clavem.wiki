@@ -3,8 +3,8 @@
 - PEM + DER
   - [x] private keys
   - [x] public keys
-  - [ ] certificates
-  - [ ] CSRs
+  - [x] certificates
+  - [x] CSRs
 - OpenSSH
   - [x] private keys
   - [ ] public keys
