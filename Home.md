@@ -9,11 +9,16 @@
 - OpenSSH
   - [x] private keys
   - [ ] encrypted private keys
-  - [x] public keys
-  - [ ] certificates
+  - [x] public keys (user)
+  - [ ] user key certificates
+  - [ ] host keys
+  - [ ] host key certificates
   - [ ] SSH2 private keys (RFC 4716)
 - GPG
   - [ ] private keys
   - [ ] public keys
   - [ ] encrypted files
   - [ ] signatures
+- Enhancement
+  - [ ] Create a separate crate for OpenSSH-format parsing
+  - [ ] Display a command tailored for inspecting specified file
