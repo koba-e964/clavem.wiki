@@ -9,7 +9,7 @@
 - OpenSSH
   - [x] private keys
   - [ ] encrypted private keys
-  - [ ] public keys
+  - [x] public keys
   - [ ] certificates
   - [ ] SSH2 private keys (RFC 4716)
 - GPG
