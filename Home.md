@@ -8,7 +8,7 @@
   - [x] CSRs
 - OpenSSH
   - [x] private keys
-  - [ ] encrypted private keys
+  - [x] encrypted private keys
   - [x] public keys (user)
   - [ ] user key certificates
   - [ ] host keys
