@@ -10,9 +10,8 @@
   - [x] private keys
   - [x] encrypted private keys
   - [x] public keys (user)
-  - [ ] user key certificates
+  - [x] user key certificates/host key certificates
   - [ ] host keys
-  - [ ] host key certificates
   - [ ] SSH2 private keys (RFC 4716)
 - GPG
   - [ ] private keys
